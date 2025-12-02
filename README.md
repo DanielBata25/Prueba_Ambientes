@@ -1,6 +1,4 @@
-# 🌱 Portal Agro-Comercial del Huila
-
-**Proyecto académico desarrollado por aprendices del SENA**, cuyo propósito es **impulsar la comercialización digital de productos agrícolas del departamento del Huila**, conectando directamente a productores locales con consumidores mediante una plataforma moderna, accesible y segura.
+rrollado por aprendices del SENA**, cuyo propósito es **impulsar la comercialización digital de productos agrícolas del departamento del Huila**, conectando directamente a productores locales con consumidores mediante una plataforma moderna, accesible y segura.
 
 Este repositorio contiene la **documentación oficial** del proyecto, incluyendo información funcional, técnica y de despliegue.  
 Forma parte de un ecosistema de repositorios interconectados que representan cada componente del sistema.
